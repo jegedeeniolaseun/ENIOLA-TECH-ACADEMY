@@ -1,0 +1,5 @@
+print("Hello, Teacher!")
+print("My name is Jegede Eniola Seun Enoch.")
+print("I am a Computer Science student at AAUA.")
+print("I am learning Python.")
+print("One day I will become a Software Engineer.")
